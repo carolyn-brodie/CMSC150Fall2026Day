@@ -14,7 +14,7 @@ class Lolli (arcade.Sprite):
 
         self.change_y = 0
 
-    def update(self, delta_time: float = 1 / 60):
+    def update(self, delta_time: float = 1 // 60, **kwargs):
 
         ## bounce off sides
         if self.left <= 0 or self.right >= SCREEN_WIDTH:
