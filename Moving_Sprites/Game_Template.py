@@ -27,12 +27,14 @@ class My_Sprite (arcade.Sprite):
 
         ## bounce off sides
         if self.left <= 0 or self.right >= WINDOW_WIDTH:
+            print("there")
             self.change_x *= -1
 
         elif self.bottom <=0 or self.top >= WINDOW_HEIGHT:
+            print("here")
             self.change_y *= -1
 
-        self.center_x += self.change_x
+
         super().update()
 
 
@@ -81,7 +83,11 @@ class GameView(arcade.View):
     def setup(self):
         """Set up the game here. Call this function to restart the game."""
         self.all_sprite_list = arcade.SpriteList()
-        self.player = My_Sprite("someimage.png", PLAYER_SCALING_FACTOR)
+        self.player = My_Sprite("./images/lollipopRed.png", PLAYER_SCALING_FACTOR)
+        self.player.center_x = 40
+        self.player.center_y = 40
+        self.player.change_x = 2
+        self.player.change_y = 2
         ## you may set a lot of other sprite related values here
         self.all_sprite_list.append(self.player)
 
@@ -93,6 +99,7 @@ class GameView(arcade.View):
         # set to. This ensures that you have a clean slate for drawing each
         # frame of the game.
         self.clear()
+        self.all_sprite_list.draw()
 
         # Code to draw other things will go here
 
