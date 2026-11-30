@@ -8,7 +8,7 @@ from arcade.examples.procedural_caves_cellular import initialize_grid
 WINDOW_WIDTH = 1280
 WINDOW_HEIGHT = 720
 WINDOW_TITLE = "Template"
-PLAYER_SCALING_FACTOR = 1
+PLAYER_SCALING_FACTOR = .9
 
 ## You may have zero or more special Sprite classes here that inherit from arcade.sprite
 ## this is one that will bounce around.  You will probably need to change it.
