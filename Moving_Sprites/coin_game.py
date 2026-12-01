@@ -12,6 +12,10 @@ SCREEN_WIDTH = 1280
 
 SCREEN_HEIGHT = 720
 
+# SCREEN_WIDTH = 2560
+#
+# SCREEN_HEIGHT = 1440
+
 WINDOW_TITLE = "Sprite Collect Coins Example"
 
 
@@ -25,7 +29,6 @@ class GameView(arcade.View):
         # Call the parent class initializer
 
         super().__init__()
-
 
         # Variables that will hold sprite lists
 
@@ -155,6 +158,11 @@ def main():
     # Create a window class. This is what actually shows up on screen
 
     window = arcade.Window(SCREEN_WIDTH, SCREEN_HEIGHT, WINDOW_TITLE)
+    # window.set_size(SCREEN_WIDTH, SCREEN_HEIGHT)
+    #
+    # print(window.size)  # what the window reports
+    # print(window.get_framebuffer_size())  # real pixels
+    # print(window.get_pixel_ratio())
 
     # Create and setup the GameView
 

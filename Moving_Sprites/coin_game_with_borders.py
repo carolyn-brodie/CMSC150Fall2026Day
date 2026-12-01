@@ -177,7 +177,9 @@ def main():
     """ Main method """
     # Create a window class. This is what actually shows up on screen
 
-    window = arcade.Window(SCREEN_WIDTH, SCREEN_HEIGHT, WINDOW_TITLE)
+    # window = arcade.Window(SCREEN_WIDTH, SCREEN_HEIGHT, WINDOW_TITLE)
+
+    # window.set_size(SCREEN_WIDTH, SCREEN_HEIGHT)
 
     # Create and setup the GameView
 
