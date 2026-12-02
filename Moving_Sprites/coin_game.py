@@ -30,6 +30,7 @@ class GameView(arcade.View):
 
         super().__init__()
 
+
         # Variables that will hold sprite lists
 
         self.player_list = None
@@ -86,6 +87,8 @@ class GameView(arcade.View):
             # Position the coin
             coin.center_x = random.randrange(SCREEN_WIDTH)
             coin.center_y = random.randrange(SCREEN_HEIGHT)
+
+
 
             # Add the coin to the lists
             self.coin_list.append(coin)
